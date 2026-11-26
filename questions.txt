@@ -1,0 +1,22 @@
+# Questions for Sameer Yadav (Portfolio Website)
+
+Hi Sameer! Here are a few questions and optional items to customize your portfolio even further:
+
+1. Resume File:
+   - We have included a "Download Resume" button in the Hero and Navigation bar. Would you like to provide your latest Resume PDF file (e.g. `Sameer_Yadav_Resume.pdf`) so we can place it in the `public/` directory for direct one-click downloading?
+
+2. Profile Photo / Headshot:
+   - Would you like to include a profile photo in the Hero or About section? If yes, please provide the image file or a link to your preferred headshot. (Currently, a modern tech avatar / initials badge with glowing accents is used).
+
+3. Contact Form Submission:
+   - In the Contact section, we provide direct one-click links to your Email (`mailto:hisameer001@gmail.com`), Phone (`tel:+91-9264973340`), LinkedIn, GitHub, and LeetCode. Would you also like the interactive message form to connect to an email dispatch service such as Formspree or EmailJS?
+
+4. Additional 5 Hackathon Wins:
+   - Your resume mentions winning 8 hackathons, and explicitly names 3 of them (Bajaj Finserv Flex it Out Hackathon 2025, Quadfusion 2025 Hackathon, Nexora Hacks Hackathon 2026). If you'd like to feature the names, organizers, or dates of the other 5 hackathons, let us know and we will add them to the awards showcase!
+
+5. College Club Details:
+   - You served as Technical Lead in 4 college clubs and technical member in 17 college clubs. Would you like the names or logos of these clubs listed, or keep it concise as highlighted metrics?
+
+6. Deployment & Domain:
+   - Do you plan to deploy this on Vercel, Netlify, GitHub Pages, or a custom domain? We can configure the build settings or scripts accordingly.
+
